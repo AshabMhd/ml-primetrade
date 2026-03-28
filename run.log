@@ -1,0 +1,9 @@
+2026-03-28 11:57:19,237 [INFO] job start
+2026-03-28 11:57:19,237 [INFO] input=data.csv config=config.yaml output=metrics.json
+2026-03-28 11:57:19,238 [INFO] config ok — version=v1 seed=42 window=5
+2026-03-28 11:57:19,250 [INFO] loaded 10000 rows from data.csv
+2026-03-28 11:57:19,255 [INFO] rolling mean done (window=5), 4 rows excluded (NaN)
+2026-03-28 11:57:19,257 [INFO] signal done — rows=9996 rate=0.483994
+2026-03-28 11:57:19,257 [INFO] metrics written to metrics.json
+2026-03-28 11:57:19,257 [INFO] summary — rows=9996 signal_rate=0.4840 latency_ms=20
+2026-03-28 11:57:19,257 [INFO] job done
